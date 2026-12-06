@@ -543,6 +543,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 * [Laravel Shift](https://laravelshift.com/) - Automated upgrade tool for Laravel projects
 * [Laravel Schema Designer](http://laravelsd.com/) - Create, export and share database schemas
 * [StyleCI](https://styleci.io) - PHP Coding Style Service
+* [Laravel Dev Tools](https://mohamed-haroun.github.io/laravel-dev-tools/en/) - Four free in-browser tools: N+1 detector and query explainer, migration to ER diagram, Laravel 13 upgrade checker, package health checker
 
 ## Miscellaneous
 
