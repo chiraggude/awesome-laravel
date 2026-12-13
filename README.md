@@ -223,6 +223,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 
 * [Cashier](https://github.com/laravel/cashier) - Subscription billing with Stripe
 * [Omnipay for Laravel](https://github.com/ignited/laravel-omnipay) - Integrate the [Omnipay](https://github.com/thephpleague/omnipay) PHP library
+* [Caravel Pay for Laravel](https://github.com/caravelpay/caravel-laravel) - Hosted card, Apple Pay, Google Pay, PayPal, and Venmo checkouts with HMAC-SHA256 webhooks and direct Polygon USDC payouts (2% Caravel fee on top of card provider fees)
 
 ##### Optimization
 
