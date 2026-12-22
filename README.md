@@ -549,6 +549,7 @@ Inspired by [ziadoz/awesome-php](https://github.com/ziadoz/awesome-php)
 * [CodeCanyon](https://codecanyon.net/tags/laravel?term=laravel) - Paid scripts and plugins
 * [Laravel Collections](https://laravelcollections.com) - Every Laravel Developers Goto Resource Site
 * [LaravelLinks](https://telegram.me/laravellinks) - A Telegram Channel dedicated to sharing great Laravel Resources
+* [Laravel Support Dates](https://versiondude.net/support/laravel) - Which Laravel versions still get security fixes, with end-of-life dates and days remaining
 
 ## Contributing
 
